@@ -32,7 +32,7 @@ They care about:
 
 
 # 4. Our Approach
-Based on the weekly research(Appendix 2.0). We have identified four design directions.
+Based on the weekly research and stand-up(Appendix 2.0, 3.0). We have identified four design directions.
 1.  Practice & Learning (Practice Planner / Smart Move Library / Guided Insights)
 2.  Coaching & Communication (Live Coaching vs Async Review + shared clips). Coaching officially supports both “synchronous, rapid corrections” and “asynchronous, accurate documentation”.
 3.  UI/architecture design prioritizing: Not disrupting player focus, Quickly resuming gameplay, Functionality available offline
@@ -177,3 +177,36 @@ These pain points map directly to “rhythm of coaching.” Dropping flow in the
 <img width="525" height="501" alt="Screenshot 2025-10-26 at 9 18 54 PM" src="https://github.com/user-attachments/assets/01c7779d-5648-476e-986d-8e60d780463b" />
 <img width="535" height="688" alt="Screenshot 2025-10-26 at 9 18 12 PM" src="https://github.com/user-attachments/assets/27240d75-8ff4-4860-9995-b5bd7fee821c" />
 
+## appendix3.0
+Stand-up Log (Week 5 presentation after feedback)
+Attendees: Jou / Sakhran / Ardhika
+Context: First stand-up after Week 5 presentation + professor’s feedback on project direction
+Professor’s key feedback (summary):
+1. “This should not be just a reference database. It has to be a tool that is actually useful in a real coaching/teaching situation.”
+2. “Reference alone is weak. You need to design how players actually internalize and repeat timing under match pressure.”
+3. “You’re allowed to narrow. Focus on intermediate players, not everyone. Solve their pain.”
+4. “Ethics, consent, credit, and power dynamics are not an appendix. They are product requirements.”
+Stand-up Outcomes (what we agreed to change):
+* We are officially scoping the target user to intermediate Tekken players. Beginners are out of scope for now.
+* The product is now defined as two connected surfaces, not just a library:
+> OverlayHUD = the “live coaching / streaming / in-match” layer
+> Move Library / Playlists = the “organize, review, take-home homework” layer
+* We’re locking in the core loop “Record → Share → Replay” as the value: a coach records timing, shares it, learner practices that exact rhythm.
+* Ethical requirements (consent prompts, visibility scope, non-shaming copy, keeping author credit on shared drills) are now part of MVP scope, not a later add-on.
+* Our success metric shifts from “did you memorize the data?” to “can you reliably execute the correct punish/sequence under pressure, and do you feel confident doing it?”
+Action Items (per person):
+* Jou:
+> * Prototype the OverlayHUD flow where the coach can surface “do this, then this, then this” live, so they don’t have to repeat the same instructions 20 times on stream verbally.
+> * Draft an ethics / tone checklist for HUD text to ensure we never shame the learner on screen.
+* Sakhran:
+> * Reposition the Move Library from “a list of moves” to “exportable homework packs,” e.g. “-12 punishers,” “wall carry into wall ender,” “Day 1 kit,” that you can DM to someone.
+> * Produce first-pass mobile layout so a player can quickly check punish options on their phone while sitting at locals.
+* Ardhika:
+> * Start a lightweight prototype for exporting a drill (timed input sequence) from HUD as a local file, and letting another player import/replay it.
+> * Spec the consent dialog: “You’re about to import @CoachName’s drill. Continue?” including author credit and scope of visibility.
+
+* Blockers/risks (shared):
+* Performance: Some setups lose FPS if the browser is open during live matches. So for now we’re prioritizing a lightweight HUD overlay and postponing heavy real-time sync / multi-recipient streaming.
+* Measurement: We still need a practical way to evaluate “repeatability under pressure.” Short term we’ll use:
+Does the learner report more confidence?
+Does the coach have to re-explain the same sequence less often?
