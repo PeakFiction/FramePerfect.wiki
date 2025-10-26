@@ -197,7 +197,7 @@ Risk: Ownership/attribution fights
 Mitigation (future): attach creator info when exporting/sharing drills so credit is carried with the file.
 
 
-# 7. Future Work / Open Ethical Questions
+# 9. Future Work / Open Ethical Questions
 * Add explicit consent prompts when importing someone else’s playlist (“This will add moves from @MentorName. Continue?”).
 * Add visibility scopes if/when cloud sync exists: private/unlisted / public.
 * Add an accessibility audit pass (e.g. WCAG contrast, non-color-only cues) before any public/beta release.
