@@ -64,15 +64,15 @@ This is the “do it with me” layer.
 
 
 ## 5.2 Move Library Website (reference + organization)
-* Move Library (per character): fast search (“df2”, “electric”), filters by startup / advantage / CH launcher, and notes/favourites so players can mark “my reliable punishers.”
-* Playlists: custom lists like “-12 punishers,” “wall enders,” “day 1 kit,” which can be reordered, renamed, and shared — no accidental duplicates.
-* Combo Maker: build combos by typing notation or tapping icons, preview as a clean visual strip, and export (e.g. for sharing or guides).
+* Move Library (per character): fast search (“df2”, “electric”), filters by startup/advantage / CH launcher, and notes/favorites so players can mark “my reliable punishers.”
+* Playlists: custom lists like “-12 punishers,” “wall enders,” “day 1 kit,” which can be reordered, renamed, and shared, with no accidental duplicates.
+* Combo Maker: build combos by typing notation or tapping icons, preview as a clean visual strip, and export (e.g., for sharing or guides).
 <img width="886" height="530" alt="Screenshot 2025-10-26 at 6 42 23 PM" src="https://github.com/user-attachments/assets/99e077af-0739-4062-b066-602f4d649cfa" />
 <img width="901" height="517" alt="Screenshot 2025-10-26 at 6 42 31 PM" src="https://github.com/user-attachments/assets/28e3885e-feb2-4e1f-a141-bd3d60a96141" />
 <img width="912" height="524" alt="Screenshot 2025-10-26 at 6 42 37 PM" src="https://github.com/user-attachments/assets/17dbdf3e-5897-4779-836d-88de2d4e95ca" />
 <img width="596" height="319" alt="Screenshot 2025-10-26 at 6 50 15 PM" src="https://github.com/user-attachments/assets/0a358110-d54d-4bcf-8e8d-b28f4f9485d0" />
 
-These features answer two needs surfaced in research: memorization (knowing the move set) and application (knowing when to use it).
+These features address two needs identified in the research: memorization (knowing the move set) and application (knowing when to use it).
 
 
 # 6. Research Summary(Appendix 1.0)
@@ -89,7 +89,7 @@ We ran 6 interviews, 12 usability sessions (web + HUD), 2 live coaching observat
 # 8. Future Work / Open Ethical Questions
 * Add explicit consent prompts when importing someone else’s playlist (“This will add moves from @MentorName. Continue?”).
 * Add visibility scopes if/when cloud sync exists: private/unlisted / public.
-* Add an accessibility audit pass (e.g. WCAG contrast, non-color-only cues) before any public/beta release.
+* Add an accessibility audit pass (e.g., WCAG contrast, non-color-only cues) before any public/beta release.
 * Consider moderation tooling: report/mute/block for abusive shared content.
 
 The goal is to keep learners in control, reduce pressure in public coaching environments, and respect community labor (mentors’ teaching and tech discovery).
