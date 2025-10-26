@@ -2,8 +2,11 @@ Welcome to the FramePerfect wiki!
 
 # 1. Project Snapshot
 
+
 ## Project name: FramePerfect
 Domain: Helping intermediate Tekken 8 players turn knowledge (frame data, punishes, matchup notes) into repeatable execution they can trust in real matches. Our focus is digital skill mastery in competitive fighting games.
+
+Link: [FramePerfect playlist](https://frame-perfect1.netlify.app)
 
 ## Core concept:
 FramePerfect turns coaching insights into repeatable timing drills. A mentor records exact inputs + rhythm for a punish / combo, shares that file, and the learner can replay and grind that timing until it sticks. (Record → Share → Replay.)
