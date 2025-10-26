@@ -1,10 +1,8 @@
-Welcome to the FramePerfect wiki!
-
 # 1. Project Snapshot
 
 
 ## Project name: FramePerfect
-Domain: Helping intermediate Tekken 8 players turn knowledge (frame data, punishes, matchup notes) into repeatable execution they can trust in real matches. Our focus is digital skill mastery in competitive fighting games.
+Domain: Helping intermediate Tekken 8 players turn knowledge (frame data, punishes, matchup notes) into repeatable execution they can trust in real matches. Our focus is on digital skill mastery in competitive fighting games.
 
 Link: [FramePerfect playlist](https://frame-perfect1.netlify.app)
 
@@ -23,8 +21,6 @@ Intermediates know “what” (the move, the frame data) but struggle with “wh
 * Command Lists show 100+ moves per character, but almost zero context of when/why to use them.
 * Frame data displays are static; they don’t teach rhythm, spacing, or match application.
 
-Result: players plateau. They build inconsistent habits because no one is handing them timing-accurate drills they can loop at home.
-
 
 # 3. Audience
 Intermediate Tekken players. They know the basics and can execute combos, but lack consistency, and can’t always apply what they “studied” during a real match. They usually practice solo and supplement with external guides
@@ -36,18 +32,31 @@ They care about:
 
 
 # 4. Our Approach
+Based on the weekly research(Appendix 2.0). We have identified four design directions.
+1.  Practice & Learning (Practice Planner / Smart Move Library / Guided Insights)
+2.  Coaching & Communication (Live Coaching vs Async Review + shared clips). Coaching officially supports both “synchronous, rapid corrections” and “asynchronous, accurate documentation”.
+3.  UI/architecture design prioritizing: Not disrupting player focus, Quickly resuming gameplay, Functionality available offline
+4. Our ethics and fairness policy is founded on three core principles: ① Integrating ethics not merely as a slogan, but as functional elements and settings; ② Designing a UI that properly visualizes not only advanced users but also intermediate ones; ③ Continuously verifying for issues while operating within the actual community.
+
+
 We frame improvement as a loop:
 1. Record the exact input sequence and timing of (for example) a -12 punish or a wall combo.
 2. Share that “drill file” with a learner, teammate, or student (Discord, local session, stream).
 3. Replay & Reflect so timing can be drilled, then send attempts back for feedback.
 This is intentionally social: it supports mentor ↔ mentee exchange and makes coaching portable across locals, streams, and voice calls. The unit requires that prototypes demonstrate multi-user social/mobile aspects, and our loop is explicitly collaborative.
 
+### Theory & Limitations
+We first explored a single service that allowed users to record their moves and instantly share them with the Library, but ran into database cost concerns.
+We also considered live sharing of recorded sequences to multiple players at once, but fighting games are extremely CPU and memory-intensive, so opening the site during play would cause lag, and only one teammate even had a gaming PC to test it.
+Because of cost, performance impact, and limited testability, we dropped this approach.
+
+
 # 5. Solution Surfaces
-## 5.1 OverlayHUD (teaching / stream layer)
+## 5.1 OverlayHUD (teaching/stream layer)
 * Displays combo / punish steps live during coaching or gameplay.
-* Records and replays sequences with timing, so players can drill rhythm, not just button order.
-* Lets mentors build structured “chapters/drills,” e.g. jab punishers → wall carry → wall ender.
-* Enables quick sharing: “Here’s exactly what I just showed you on stream, go practise it.”
+* Records and replays sequences with timing so that players can drill rhythm, not just button order.
+* Let's mentors build structured “chapters/drills,” e.g., jab punishers → wall carry → wall ender.
+* Enables quick sharing: “Here’s exactly what I just showed you on stream, go practice it.”
 This is the “do it with me” layer.
 <img width="780" height="501" alt="Screenshot 2025-10-26 at 6 42 52 PM" src="https://github.com/user-attachments/assets/91ce24c7-78cb-4294-88a6-2d3239d4b0e0" />
 <img width="763" height="518" alt="Screenshot 2025-10-26 at 6 42 45 PM" src="https://github.com/user-attachments/assets/039b6ebb-07d6-4901-8325-59e6fa9aaee7" />
@@ -66,14 +75,46 @@ This is the “do it with me” layer.
 These features answer two needs surfaced in research: memorization (knowing the move set) and application (knowing when to use it).
 
 
-# 6. Research Summary
+# 6. Research Summary(Appendix 1.0)
+We ran 6 interviews, 12 usability sessions (web + HUD), 2 live coaching observations, and a short survey (SUS 72.1). Players said playlists made lessons feel structured, the HUD reduced stress while teaching, and shared clips/playlists felt valuable, but alt-tabbing between browser and OBS broke flow, and they asked for mobile-first access and direct “send to HUD” syncing.
+
+
+# 7. Prototype Status (Week 13)
+<img width="491" height="332" alt="Screenshot 2025-10-26 at 6 43 44 PM" src="https://github.com/user-attachments/assets/25e8c68f-7483-4b19-aa93-4e8f25a89781" />
+<img width="1414" height="2000" alt="2" src="https://github.com/user-attachments/assets/f45329ed-c0fe-46a6-8ff1-c3575e02c5dd" />
+<img width="1414" height="2000" alt="3" src="https://github.com/user-attachments/assets/51ae4c2c-15b7-47d0-96e5-c3773f293c1b" />
+
+
+
+# 8. Future Work / Open Ethical Questions
+* Add explicit consent prompts when importing someone else’s playlist (“This will add moves from @MentorName. Continue?”).
+* Add visibility scopes if/when cloud sync exists: private/unlisted / public.
+* Add an accessibility audit pass (e.g. WCAG contrast, non-color-only cues) before any public/beta release.
+* Consider moderation tooling: report/mute/block for abusive shared content.
+
+The goal is to keep learners in control, reduce pressure in public coaching environments, and respect community labor (mentors’ teaching and tech discovery).
+
+
+
+### Contributions
+Muhammad Sakhran Thayyib (testing, Final system adjustments for OverlayHUD and Move Library Website)
+
+Jou Wakabayashi(implementing the OverlayHUD system and design)
+
+Ardhika Satria Narendra (implementing the Move Library Website)
+
+
+
+# Appendices
+
+## appendix1.0
 ### Purpose
 We ran research to confirm two core assumptions behind FramePerfect:
 Intermediate players don’t just need information (frame data, combo lists), they need structured, confidence-building repetition with timing that they can reuse in real match flow.
 Coaching in this scene is already social (Discord calls, Twitch, locals), so our tool has to travel with that coaching instead of replacing it. It needs to “slot in” to existing behavior, not force a new platform.
 
 ### Methods
-6 semi-structured interviews (3 mentors / streamers / club leads, 3 learners; 30–45 min each)
+6 semi-structured interviews (3 mentors/streamers/club leads, 3 learners; 30–45 min each)
 12-participant usability sessions on the web app + OverlayHUD prototype (25–35 min)
 Short post-session survey (SUS + open text), n = 12
 Contextual observation of 2 live mentoring/teaching streams (Twitch / Discord, ~90 min each)
@@ -115,115 +156,12 @@ These pain points map directly to “rhythm of coaching.” Dropping flow in the
 * Combo Maker flow (write → export): success 10/12
 > → 2 failures were browser issues, not concept confusion.
 
-# 7. Prototype Status (Week 13)
-<img width="491" height="332" alt="Screenshot 2025-10-26 at 6 43 44 PM" src="https://github.com/user-attachments/assets/25e8c68f-7483-4b19-aa93-4e8f25a89781" />
-<img width="1414" height="2000" alt="2" src="https://github.com/user-attachments/assets/f45329ed-c0fe-46a6-8ff1-c3575e02c5dd" />
-<img width="1414" height="2000" alt="3" src="https://github.com/user-attachments/assets/51ae4c2c-15b7-47d0-96e5-c3773f293c1b" />
-
-
-
-By the exhibition/tradeshow, we delivered a proof-of-concept prototype.
-In course terms, that means:
-* It balances simulation and partial functionality.
-* It lets someone outside the team meaningfully interact with the core idea (multi-user, timing-sharing practice), even if not every feature is fully built.
-* It shows enough of the social/mobile loop for people to understand how players/mentors collaborate.
-
-**Concretely, we showed:**
-**OverlayHUD flow: record → save → replay a punish/sequence.**
-**Move Library / Playlist flow: browse moves, star favorites, bundle them into a training list you can hand to someone.**
-**The messaging behind “From scattered to structured” and “Bridging memorization and application.” **
-
-Attendees could grasp the story without us walking them through every click, which is an explicit expectation for the prototype.
-
-
-
-# 8. Ethical Considerations
-
-**1. Ethics Lens We Applied**
-We evaluated FramePerfect through the “Ethics for Interaction Design” lens throughout ideation, prototyping, and evaluation. Our focus areas were:
-* Privacy & data control
-* Consent & clarity of sharing
-* Inclusion & access
-* Community impact/power dynamics
-These areas map to what the course expects us to consider for social/mobile systems.
-
-**2. Stakeholders**
-* Mentors/streamers: people who demonstrate techniques live, create drills, and share playlists/drill files.
-* Learners/mentees: intermediate players who import those drills and practice timing.
-* Community moderators / TOs: people who keep local scenes and Discords healthy.
-* Bystanders/audiences: people watching streams or locals who might be indirectly exposed to these tools.
-We explicitly include mentors and learners because the product encodes a power relationship (one teaches, one imitates). We also include bystanders because features like OverlayHUD can surface content during a public stream.
-
-**3. Data & Privacy**
-Current prototype decisions:
-* Favorites, notes, and playlists are stored locally (client-side). There is no central server, no account, no login.
-* Shared playlists are just URL-encoded sets of moves / drills. The expectation is clear: if you open a link from someone, you’re importing their playlist into your view.
-* During user evaluation we followed consent basics:
-* Told participants what we’re recording / not recording.
-* Used pseudonyms, avoided collecting sensitive personal info.
-* Screen or video capture was optional, not assumed.
-
-Ethical motivation:
-We want players to feel like they control what’s being logged, and to avoid “silent tracking of your practice sessions.”
-
-**4. Inclusion & Access**
-
-We treat “can you actually use this quickly under pressure?” as an inclusion question, not just UI polish.
-* Readability: clear typography, sticky table headers for long move lists.
-* Keyboard-accessible controls (not mouse-only).
-* Mobile-friendly reading mode for lookup during locals / coaching.
-* Plain language in labels (“-12 punishers”, “wall ender”) instead of jargon.
-
-This matters because our target players are often multitasking: watching, playing, and listening to feedback live. Accessibility here is part of fairness.
-
-**5. Power & Fairness**
-
-We are aware of mentor/coach power in fighting game communities.
-* We avoid dark patterns: there is no “you must follow me / like me” gating to access a shared drill.
-* When a mentor shares a playlist or timing file, we plan to preserve authorship/credit so people can’t quietly steal that work.
-* We intentionally do not design shaming features (no “you dropped it 7 times in a row” callout overlay during stream).
-
-Fairness also includes moderation culture: a coach should not weaponize the tool to embarrass a learner on stream.
-
-**6. Risks & Mitigations**
-
-Risk: Public pressure/humiliation on stream
-Mitigation: OverlayHUD feedback uses neutral phrasing and avoids “you failed” language in front of viewers
-
-Risk: Harassment or spam via shared playlists/links
-Mitigation: links are meant to be non-indexable / point-to-point; the UI includes easy “clear playlist” / “remove import” actions so you can drop unwanted content fast.
-
-Risk: Surveillance feeling (“your practice is being tracked”)
-Mitigation: logs stay client-side. If we ever add online sync, it must be opt-in, not silent or default.
-
-Risk: Ownership/attribution fights
-Mitigation (future): attach creator info when exporting/sharing drills so credit is carried with the file.
-
-
-# 9. Future Work / Open Ethical Questions
-* Add explicit consent prompts when importing someone else’s playlist (“This will add moves from @MentorName. Continue?”).
-* Add visibility scopes if/when cloud sync exists: private/unlisted / public.
-* Add an accessibility audit pass (e.g. WCAG contrast, non-color-only cues) before any public/beta release.
-* Consider moderation tooling: report/mute/block for abusive shared content.
-
-The goal is to keep learners in control, reduce pressure in public coaching environments, and respect community labor (mentors’ teaching and tech discovery).
-
-
-
-### Team & Roles
-Muhammad Sakhran Thayyib (Muhammad)
-* CS Double Degree (UI ↔ UQ).
-* Tekken 8 tournament organizer (50+ entrants).
-* Strong Tekken domain knowledge and community ties.
-* Led previous stakeholder-facing software projects.
-
-Jou Wakabayashi
-* IT student (UQ).
-* Versatile programmer across many languages.
-* Strong technical problem-solver who builds scalable, reliable systems. 
-
-Ardhika Satria Narendra (Ardhika)
-* CS Double Degree (UI ↔ UQ).
-* Broad academic base and strong networking/coordination skills.
-* Experienced in stakeholder-driven teamwork.
+## appendix2.0
+<img width="358" height="679" alt="Screenshot 2025-10-26 at 9 22 53 PM" src="https://github.com/user-attachments/assets/fbfe6461-4194-40a7-a00f-617c505dced0" />
+<img width="546" height="531" alt="Screenshot 2025-10-26 at 9 22 03 PM" src="https://github.com/user-attachments/assets/5683a2c5-fca1-4602-a246-81fa231d6e74" />
+<img width="572" height="513" alt="Screenshot 2025-10-26 at 9 21 21 PM" src="https://github.com/user-attachments/assets/e9b48c4c-da42-4d91-9392-9aa4a788f681" />
+<img width="505" height="670" alt="Screenshot 2025-10-26 at 9 20 33 PM" src="https://github.com/user-attachments/assets/dc3a8da8-3ae1-43e1-8ac3-392a6262a2d2" />
+<img width="505" height="513" alt="Screenshot 2025-10-26 at 9 19 49 PM" src="https://github.com/user-attachments/assets/9a6c003b-2752-42bb-af7e-0199af769fee" />
+<img width="525" height="501" alt="Screenshot 2025-10-26 at 9 18 54 PM" src="https://github.com/user-attachments/assets/01c7779d-5648-476e-986d-8e60d780463b" />
+<img width="535" height="688" alt="Screenshot 2025-10-26 at 9 18 12 PM" src="https://github.com/user-attachments/assets/27240d75-8ff4-4860-9995-b5bd7fee821c" />
 
