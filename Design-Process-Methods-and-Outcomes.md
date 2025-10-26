@@ -66,7 +66,7 @@ These features answer two needs surfaced in research: memorization (knowing the 
 # 6. Research Summary
 ### Purpose
 We ran research to confirm two core assumptions behind FramePerfect:
-Intermediate players don’t just need information (frame data, combo lists) — they need structured, confidence-building repetition with timing that they can reuse in real match flow.
+Intermediate players don’t just need information (frame data, combo lists), they need structured, confidence-building repetition with timing that they can reuse in real match flow.
 Coaching in this scene is already social (Discord calls, Twitch, locals), so our tool has to travel with that coaching instead of replacing it. It needs to “slot in” to existing behavior, not force a new platform.
 
 ### Methods
@@ -210,7 +210,7 @@ The goal is to keep learners in control, reduce pressure in public coaching envi
 ### Team & Roles
 Muhammad Sakhran Thayyib (Muhammad)
 * CS Double Degree (UI ↔ UQ).
-* Tekken 8 tournament organiser (50+ entrants).
+* Tekken 8 tournament organizer (50+ entrants).
 * Strong Tekken domain knowledge and community ties.
 * Led previous stakeholder-facing software projects.
 
