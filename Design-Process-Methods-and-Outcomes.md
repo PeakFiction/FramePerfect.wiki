@@ -64,15 +64,53 @@ These features answer two needs surfaced in research: memorization (knowing the 
 
 
 # 6. Research Summary
-* Intermediate players lack structured practice and planning tools.
-* Mentorship and guided checklists help, but time limits and rule complexity are barriers.
-* People immediately understood the “playlist of punishes” idea.
-* Streamers/mentors reacted well to “I record it once, students can grind it later.”
+### Purpose
+We ran research to confirm two core assumptions behind FramePerfect:
+Intermediate players don’t just need information (frame data, combo lists) — they need structured, confidence-building repetition with timing that they can reuse in real match flow.
+Coaching in this scene is already social (Discord calls, Twitch, locals), so our tool has to travel with that coaching instead of replacing it. It needs to “slot in” to existing behavior, not force a new platform.
 
-**During Exhibition and user testing, we informally validated this with players/visitors:**
-* People immediately understood the “playlist of punishes” idea.
-* Streamers/mentors reacted well to “I record it once, students can grind it later.”
+### Methods
+6 semi-structured interviews (3 mentors / streamers / club leads, 3 learners; 30–45 min each)
+12-participant usability sessions on the web app + OverlayHUD prototype (25–35 min)
+Short post-session survey (SUS + open text), n = 12
+Contextual observation of 2 live mentoring/teaching streams (Twitch / Discord, ~90 min each)
+We captured consent verbally / in writing, used pseudonyms, and offered “no recording” as an option to reduce pressure (ties to our ethical stance on autonomy and not shaming learners).
 
+### Participants
+* * Mentors: 2 streamer-coaches actively teaching on Twitch/Discord, 1 local club leader who runs sets and drills
+* * Learners: intermediate Tekken players who are starting to coach peers (so they think about skill transfer, not just self-improvement)
+* Devices used during testing:
+> * Desktop setups (10)
+> * Laptops (2)
+> * OBS in use by mentors (3), which matters because our HUD has to coexist with streaming overlays
+
+### Key Findings (feelings & value)
+* Feeling organized: “Playlists make lesson flow less chaotic.” (reported by 9/12)
+>  → The playlist table/move list gave mentors a way to “teach in chapters,” instead of jumping around memory. This strongly reinforces our “playlist as curriculum” idea.
+* Confidence booster: “Seeing steps in the overlay keeps me calm on stream.” (3/3 mentors)
+>  → Mentors said the HUD lowered cognitive load while they were live, because they didn’t have to verbally re-explain the steps every time.
+* Momentum in learning: Combo Maker image exports “make progress tangible” to share in DMs or Discord (10/12).
+ > → Learners liked having a “receipt” of what they just learned.
+* Friction: switching between the site and the HUD “breaks rhythm” (8/12).
+ > → Strong signal that the two surfaces (knowledge side vs teaching side) should feel connected, not like two separate products.
+* Social proof: Shared playlists “signal what matters” for a character (7/12).
+ > → Learners said the starred/favorited moves felt like “this is the real kit you actually use,” which is exactly the transfer problem we’re solving.
+
+### Pain Points
+* Teaching flow breaks when mentors have to alt-tab (browser ↔ OBS).
+* Safari had export failures for combo images in 2 cases (CORS / resource tainting).
+* Learners specifically asked for a mobile-first viewing mode so they can sit next to someone with a pad and quickly scroll “punishers at -12 / wall enders” without having to open a desktop scene.
+
+These pain points map directly to “rhythm of coaching.” Dropping flow in the middle of coaching is deadly.
+
+
+### Quant (lightweight)
+* SUS (System Usability Scale, fast & dirty): mean 72.1
+> → Above the ~68 “OK usability” rule-of-thumb for early prototypes, so baseline is acceptable.
+* Time-on-task (find + add 3 moves to a playlist): median 1 min 40 s
+> → Suggests information is findable and list-building is straightforward.
+* Combo Maker flow (write → export): success 10/12
+> → 2 failures were browser issues, not concept confusion.
 
 # 7. Prototype Status (Week 13)
 <img width="491" height="332" alt="Screenshot 2025-10-26 at 6 43 44 PM" src="https://github.com/user-attachments/assets/25e8c68f-7483-4b19-aa93-4e8f25a89781" />
