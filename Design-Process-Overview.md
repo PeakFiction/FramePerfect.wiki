@@ -32,7 +32,7 @@ They care about:
 
 
 # 4. Our Approach
-Based on the weekly `_**research**_` and `_**stand-up**_`(Appendix 2.0, 3.0). We have identified four design directions.
+Based on the weekly _**research**_ and _**stand-up**_(Appendix 2.0, 3.0). We have identified four design directions.
 1.  Practice & Learning (Practice Planner / Smart Move Library / Guided Insights)
 2.  Coaching & Communication (Live Coaching vs Async Review + shared clips). Coaching officially supports both “synchronous, rapid corrections” and “asynchronous, accurate documentation”.
 3.  UI/architecture design prioritizing: Not disrupting player focus, Quickly resuming gameplay, Functionality available offline
