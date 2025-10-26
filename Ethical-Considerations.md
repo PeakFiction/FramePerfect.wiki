@@ -18,8 +18,8 @@ We explicitly include mentors and learners because the product encodes a power r
 **3. Data & Privacy**
 Current prototype decisions:
 * Favorites, notes, and playlists are stored locally (client-side). There is no central server, no account, no login.
-* Shared playlists are just URL-encoded sets of moves / drills. The expectation is clear: if you open a link from someone, you’re importing their playlist into your view.
-* During user evaluation we followed consent basics:
+* Shared playlists are just URL-encoded sets of moves/drills. The expectation is clear: if you open a link from someone, you’re importing their playlist into your view.
+* During user evaluation, we followed consent basics:
 * Told participants what we’re recording / not recording.
 * Used pseudonyms, avoided collecting sensitive personal info.
 * Screen or video capture was optional, not assumed.
@@ -32,7 +32,7 @@ We want players to feel like they control what’s being logged, and to avoid �
 We treat “can you actually use this quickly under pressure?” as an inclusion question, not just UI polish.
 * Readability: clear typography, sticky table headers for long move lists.
 * Keyboard-accessible controls (not mouse-only).
-* Mobile-friendly reading mode for lookup during locals / coaching.
+* Mobile-friendly reading mode for lookup during locals/coaching.
 * Plain language in labels (“-12 punishers”, “wall ender”) instead of jargon.
 
 This matters because our target players are often multitasking: watching, playing, and listening to feedback live. Accessibility here is part of fairness.
