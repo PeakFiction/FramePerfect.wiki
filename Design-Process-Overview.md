@@ -197,10 +197,10 @@ Stand-up Outcomes (what we agreed to change):
 Action Items (per person):
 * Jou:
 > * Prototype the OverlayHUD flow where the coach can surface “do this, then this, then this” live, so they don’t have to repeat the same instructions 20 times on stream verbally.
-> * Draft an ethics / tone checklist for HUD text to ensure we never shame the learner on screen.
+> * Draft an ethics/tone checklist for HUD text to ensure we never shame the learner on screen.
 * Sakhran:
 > * Reposition the Move Library from “a list of moves” to “exportable homework packs,” e.g. “-12 punishers,” “wall carry into wall ender,” “Day 1 kit,” that you can DM to someone.
-> * Produce first-pass mobile layout so a player can quickly check punish options on their phone while sitting at locals.
+> * Produce first-pass web layout so a player can quickly check punish options on their PC while sitting at locals.
 * Ardhika:
 > * Start a lightweight prototype for exporting a drill (timed input sequence) from HUD as a local file, and letting another player import/replay it.
 > * Spec the consent dialog: “You’re about to import @CoachName’s drill. Continue?” including author credit and scope of visibility.
