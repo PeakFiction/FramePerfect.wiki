@@ -103,23 +103,9 @@ Jou Wakabayashi(implementing the OverlayHUD system and design)
 
 Ardhika Satria Narendra (implementing the Move Library Website)
 
-# References
-
-* Clark, H. H., & Brennan, S. E. (1991). Grounding in communication. In L. B. Resnick, J. M. Levine, & S. D. Teasley (Eds.), Perspectives on socially shared cognition (pp. 127–149). American Psychological Association.
-* Aoki, P. M., Grinter, R. E., Hurst, A., Szymanski, M. H., Thornton, J. D., & Woodruff, A. (2002). Sotto Voce: Exploring the interplay of conversation and mobile audio spaces. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 431–438). ACM.
-* Satyanarayanan, M. (2011). Mobile computing: The next decade. Proceedings of the 1st ACM Workshop on Mobile Cloud Computing & Services: Social Networks and Beyond, 5–10.
-* (Used here for principles of resumability, offline-first, and attention as a scarce resource.)
-* Grudin, J. (1994). Groupware and social dynamics: Eight challenges for developers. Communications of the ACM, 37(1), 92–105.
-* Loke, L., & Matthews, B. (2020). Ethics for interaction design. [Course reading / teaching reference on embedding ethics as practice, not appendices.]
-* (If this is a course chapter / lecture note rather than a published book chapter, you can cite it as instructional material:
-* Loke, L., & Matthews, B. (2020). Ethics for interaction design [Lecture notes]. School of Information Environments.)
-* Winner, L. (1980). Do artifacts have politics? Daedalus, 109(1), 121–136.
-* Akrich, M. (1992). The de-scription of technical objects. In W. E. Bijker & J. Law (Eds.), Shaping technology / building society: Studies in sociotechnical change (pp. 205–224). MIT Press.
-* Bernstein, M. S., Little, G., Miller, R. C., Hartmann, B., Ackerman, M. S., Karger, D. R., Crowell, D., & Panovich, K. (2011). Soylent: A word processor with a crowd inside. In Proceedings of the 24th annual ACM symposium on User interface software and technology (pp. 313–322). ACM.
-
 # Appendices
 
-## appendix1.0
+## Appendix 1.0
 ### Purpose
 We ran research to confirm two core assumptions behind FramePerfect:
 Intermediate players don’t just need information (frame data, combo lists), they need structured, confidence-building repetition with timing that they can reuse in real match flow.
