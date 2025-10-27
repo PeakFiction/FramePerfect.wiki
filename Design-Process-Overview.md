@@ -166,18 +166,9 @@ These pain points map directly to “rhythm of coaching.” Dropping flow in the
 * Time-on-task (find + add 3 moves to a playlist): median 1 min 40 s
 > → Suggests information is findable and list-building is straightforward.
 * Combo Maker flow (write → export): success 10/12
-> → 2 failures were browser issues, not concept confusion.
+> → 2 failures were browser issues, not concept confusion
 
-## appendix2.0
-<img width="358" height="679" alt="Screenshot 2025-10-26 at 9 22 53 PM" src="https://github.com/user-attachments/assets/fbfe6461-4194-40a7-a00f-617c505dced0" />
-<img width="546" height="531" alt="Screenshot 2025-10-26 at 9 22 03 PM" src="https://github.com/user-attachments/assets/5683a2c5-fca1-4602-a246-81fa231d6e74" />
-<img width="572" height="513" alt="Screenshot 2025-10-26 at 9 21 21 PM" src="https://github.com/user-attachments/assets/e9b48c4c-da42-4d91-9392-9aa4a788f681" />
-<img width="505" height="670" alt="Screenshot 2025-10-26 at 9 20 33 PM" src="https://github.com/user-attachments/assets/dc3a8da8-3ae1-43e1-8ac3-392a6262a2d2" />
-<img width="505" height="513" alt="Screenshot 2025-10-26 at 9 19 49 PM" src="https://github.com/user-attachments/assets/9a6c003b-2752-42bb-af7e-0199af769fee" />
-<img width="525" height="501" alt="Screenshot 2025-10-26 at 9 18 54 PM" src="https://github.com/user-attachments/assets/01c7779d-5648-476e-986d-8e60d780463b" />
-<img width="535" height="688" alt="Screenshot 2025-10-26 at 9 18 12 PM" src="https://github.com/user-attachments/assets/27240d75-8ff4-4860-9995-b5bd7fee821c" />
-
-## appendix3.0
+## Appendix
 Stand-up Log (Week 5 presentation after feedback)
 Attendees: Jou / Muhammad / Ardhika
 Context: First stand-up after Week 5 presentation + professor’s feedback on project direction
