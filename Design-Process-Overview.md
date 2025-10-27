@@ -32,7 +32,7 @@ They care about:
 
 
 # 4. Our Approach
-Based on the weekly _**research**_ and _**stand-up**_(Appendix 2.0, 3.0). We have identified four design directions.
+Based on the weekly _**research**_ and _**stand-up**_(Appendices). We have identified four design directions.
 1.  Practice & Learning (Practice Planner / Smart Move Library / Guided Insights)
 2.  Coaching & Communication (Live Coaching vs Async Review + shared clips). Coaching officially supports both “synchronous, rapid corrections” and “asynchronous, accurate documentation”.
 3.  UI/architecture design prioritizing: Not disrupting player focus, Quickly resuming gameplay, Functionality available offline
@@ -75,7 +75,7 @@ This is the “do it with me” layer.
 These features address two needs identified in the research: memorization (knowing the move set) and application (knowing when to use it).
 
 
-# 6. Research Summary(Appendix 1.0)
+# 6. Research Summary(Appendix)
 We ran 6 interviews, 12 usability sessions (web + HUD), 2 live coaching observations, and a short survey (SUS 72.1). Players said playlists made lessons feel structured, the HUD reduced stress while teaching, and shared clips/playlists felt valuable, but alt-tabbing between browser and OBS broke flow, and they asked for mobile-first access and direct “send to HUD” syncing.
 
 
@@ -105,7 +105,7 @@ Ardhika Satria Narendra (implementing the Move Library Website)
 
 # Appendices
 
-## Appendix 1.0
+## Appendix
 ### Purpose
 We ran research to confirm two core assumptions behind FramePerfect:
 Intermediate players don’t just need information (frame data, combo lists), they need structured, confidence-building repetition with timing that they can reuse in real match flow.
