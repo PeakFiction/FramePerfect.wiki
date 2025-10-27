@@ -179,7 +179,7 @@ These pain points map directly to “rhythm of coaching.” Dropping flow in the
 
 ## appendix3.0
 Stand-up Log (Week 5 presentation after feedback)
-Attendees: Jou / Sakhran / Ardhika
+Attendees: Jou / Muhammad / Ardhika
 Context: First stand-up after Week 5 presentation + professor’s feedback on project direction
 Professor’s key feedback (summary):
 1. “This should not be just a reference database. It has to be a tool that is actually useful in a real coaching/teaching situation.”
@@ -198,7 +198,7 @@ Action Items (per person):
 * Jou:
 > * Prototype the OverlayHUD flow where the coach can surface “do this, then this, then this” live, so they don’t have to repeat the same instructions 20 times on stream verbally.
 > * Draft an ethics/tone checklist for HUD text to ensure we never shame the learner on screen.
-* Sakhran:
+* Muhammad:
 > * Reposition the Move Library from “a list of moves” to “exportable homework packs,” e.g. “-12 punishers,” “wall carry into wall ender,” “Day 1 kit,” that you can DM to someone.
 > * Produce first-pass web layout so a player can quickly check punish options on their PC while sitting at locals.
 * Ardhika:
