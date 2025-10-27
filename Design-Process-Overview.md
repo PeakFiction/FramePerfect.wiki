@@ -1,3 +1,9 @@
+* Muhammad Sakhran Thayyib, 49063581
+* Jou Wakabayashi, 49411007
+* Ardhika Satria Narendra, 49062717
+* Team 14, FramePerfect
+
+# FramePerfect
 # 1. Project Snapshot
 
 
